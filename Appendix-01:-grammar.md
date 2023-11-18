@@ -207,8 +207,8 @@ keyword:
   '_' id-sequence
 
 compound-name:
-  identifier
-  compound-name '.' identifier
+  undeclared-identifier
+  compound-name '.' undeclared-identifier
 
 identifier:
   identifier-start id-sequence
