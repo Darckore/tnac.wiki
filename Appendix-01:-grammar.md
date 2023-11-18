@@ -1,7 +1,5 @@
 # tnac grammar
 
-This is the complete tnac grammar
-
 ```
 program:
   import-seq module-def
