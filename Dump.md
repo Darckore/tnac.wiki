@@ -75,7 +75,7 @@ You can also make it do the interpreting and printing, but stay in interactive m
 ## Syntax
 
 This section will contain syntax basics along with some examples.
-For a taste of actual grammatics behind all this, see [grammar](stuff/grammar.md)
+For a taste of actual grammatics behind all this, see [grammar](https://github.com/Darckore/tnac/wiki/Appendix-01:-grammar)
 
 ### Comments
 
