@@ -13,7 +13,7 @@ import-directive:
   _import compound-name [alias-decl]
 
 alias-decl:
-  _as identifier
+  _as undeclared-identifier
 
 module-def:
   entry-def scope
