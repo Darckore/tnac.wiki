@@ -86,8 +86,12 @@ pow-expr:
   pow-expr pow-operator unary-expr
 
 unary-expr:
-  call-expr
+  dot-expr
   unary-operator unary-expr
+
+dot-expr:
+  call-expr
+  dot-expr '.' call-expr
 
 call-expr:
   primary-expr
