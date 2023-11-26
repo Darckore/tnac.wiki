@@ -86,16 +86,19 @@ pow-expr:
   pow-expr pow-operator unary-expr
 
 unary-expr:
-  dot-expr
+  postfix-expr
   unary-operator unary-expr
 
-dot-expr:
+postfix-expr:
+  primary-expr
   call-expr
-  dot-expr '.' call-expr
+  dot-expr
 
 call-expr:
-  primary-expr
-  call-expr args
+  postfix-expr args
+
+dot-expr:
+  postfix-expr '.' id-expr
 
 primary-expr:
   result-expr
