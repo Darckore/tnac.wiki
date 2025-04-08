@@ -105,7 +105,7 @@ primary-expr:
   literal-expr
   id-expr
   typed-expr
-  anonimous-function
+  anonymous-function
   conditional-expr
   '(' expr ')'
   abs-expr
@@ -187,7 +187,7 @@ literal-expr:
   _pi
   _e
 
-anonimous-function:
+anonymous-function:
   _fn func-params func-body
 
 typed-expr:
