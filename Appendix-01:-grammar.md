@@ -153,7 +153,7 @@ var-decl:
   undeclared-identifier '=' expr
 
 func-decl:
-  undeclared-identifier func-params func-body
+  _fn identifier func-params func-body
 
 func-body:
   ';'
