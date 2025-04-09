@@ -93,12 +93,16 @@ postfix-expr:
   primary-expr
   call-expr
   dot-expr
+  tail-expr
 
 call-expr:
   postfix-expr args
 
 dot-expr:
   postfix-expr '.' id-expr
+
+tail-expr:
+  postfix-expr '@'
 
 primary-expr:
   result-expr
@@ -186,6 +190,7 @@ literal-expr:
   _i
   _pi
   _e
+  _undef
 
 anonymous-function:
   _fn func-params func-body
@@ -197,7 +202,7 @@ type-name:
   type-keyword
 
 type-keyword: one of
-  _cplx _frac _int _flt _bool
+  _cplx _frac _int _flt _bool _array
 
 args:
   '(' arg-list ')'
@@ -286,10 +291,10 @@ additive-operator: one of
   + -
 
 unary-operator: one of
-  + - ~ ! ?
+  + - ~ ! ? @
 
 operator: one of
-  . + - ~ * / % | ^ & ! ? = ** // < > <= >= == != && || ->
+  . + - ~ * / % | ^ & ! ? = ** // < > <= >= == != && || -> @
 
 string-literal:
   ' anything '
