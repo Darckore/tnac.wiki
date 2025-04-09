@@ -114,6 +114,13 @@ primary-expr:
   '(' expr ')'
   abs-expr
   array-expr
+  type-check-expr
+
+type-check-expr:
+  type-id '?' primary-expr
+
+type-id: one of
+  _int _flt _bool _array _cplx _frac _fn _undef
 
 array-expr:
   '[' arg-list ']'
