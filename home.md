@@ -3,6 +3,6 @@
 Welcome to tnac - Totally (Absolutely, Positively, Definitely) Not Another Calculator.
 
 ***
-UNDER CONSTRUCTION see [dump](https://github.com/Darckore/tnac/wiki/Dump) until this page is done
+UNDER CONSTRUCTION see [dump](dump.md) until this page is done
 * Something will be here, I promise
-* [Appendix 01: grammar](https://github.com/Darckore/tnac/wiki/Appendix-01:-grammar)
+* [Appendix 01: grammar](app-01.-grammar.md)
