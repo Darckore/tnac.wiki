@@ -5,4 +5,4 @@ Welcome to tnac - Totally (Absolutely, Positively, Definitely) Not Another Calcu
 ***
 UNDER CONSTRUCTION see [dump](dump) until this page is done
 * Something will be here, I promise
-* [grammar](app/app-01.-grammar)
+* [grammar](app-01.-grammar)
