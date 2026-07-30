@@ -115,6 +115,18 @@ primary-expr:
   abs-expr
   array-expr
   type-check-expr
+  io-expr
+
+io-expr:
+  _io io-sequence
+
+io-sequence:
+  ''
+  io-sequence io-clause
+
+io-clause:
+  '<-' unary-expr
+  '->' id-expr
 
 type-check-expr:
   type-id '?' primary-expr
