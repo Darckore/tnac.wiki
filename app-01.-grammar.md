@@ -230,8 +230,11 @@ capture-list:
   capture-list capture
 
 capture:
-  var-decl
-  id-expr
+  id-expr capture-init
+
+capture-init:
+  ''
+  '=' logical-or-expr
 
 typed-expr:
   type-name args
