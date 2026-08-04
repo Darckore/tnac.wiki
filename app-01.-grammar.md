@@ -180,7 +180,7 @@ var-decl:
   undeclared-identifier '=' expr
 
 func-decl:
-  _fn identifier func-params func-body
+  _fn identifier func-params closure-capture func-body
 
 func-body:
   ';'
@@ -216,7 +216,22 @@ literal-expr:
   _undef
 
 anonymous-function:
-  _fn func-params func-body
+  _fn func-params closure-capture func-body
+
+closure-capture:
+  ''
+  '<-' capture-clause
+
+capture-clause:
+  '[' capture-list ']'
+
+capture-list:
+  capture
+  capture-list capture
+
+capture:
+  var-decl
+  id-expr
 
 typed-expr:
   type-name args
