@@ -94,6 +94,7 @@ postfix-expr:
   call-expr
   dot-expr
   tail-expr
+  bind-expr
 
 call-expr:
   postfix-expr args
@@ -103,6 +104,9 @@ dot-expr:
 
 tail-expr:
   postfix-expr '@'
+
+bind-expr:
+  postfix-expr bind-args
 
 primary-expr:
   result-expr
@@ -248,6 +252,9 @@ type-keyword: one of
 
 args:
   '(' arg-list ')'
+
+bind-args:
+  '[' arg-list ']'
 
 arg-list:
   ''
