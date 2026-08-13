@@ -205,6 +205,7 @@ result-expr:
 
 id-expr:
   identifier (previously declared)
+  _this
 
 literal-expr:
   number
